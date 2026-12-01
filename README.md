@@ -67,7 +67,7 @@ shasum -a 256 ~/Downloads/Laya-1.0.dmg
 
 | File | SHA-256 |
 |---|---|
-| Laya-1.0.dmg | `a5ecf74d0f209a56409912341674a420687e667e9cd146d066ec0e11e49cb195` |
+| Laya-1.0.dmg | `70246d410aaea764e2bdb55968f4907572637319e8e2189dd603ee166ea35ad0` |
 | MiniTab-1.0.dmg | `45eaffa63719bf956889bad9618b331d02c71fe2f607b9ea64fb411c85240ea4` |
 
 ---
