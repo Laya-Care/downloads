@@ -8,8 +8,8 @@
 
 | | App | What it is | Download |
 |---|---|---|---|
-| <img src="laya.png" width="44" alt=""> | **Laya 1.0** | A caretaker widget: one calm rhythm for your eyes, your body and your drinks. | [Laya-1.0.dmg](https://github.com/Laya-Care/downloads/raw/main/Laya-1.0.dmg) (4.9 MB) |
-| <img src="minitab.png" width="44" alt=""> | **MiniTab 1.0** | A Command+Tab replacement that shows only the windows of the desktop you are on. | [MiniTab-1.0.dmg](https://github.com/Laya-Care/downloads/raw/main/MiniTab-1.0.dmg) (2.1 MB) |
+| <img src="laya.png" width="44" alt=""> | **Laya 1.1** | A caretaker widget: one calm rhythm for your eyes, your body and your drinks. | [Laya-1.1.dmg](https://github.com/Laya-Care/downloads/raw/main/Laya-1.1.dmg) (4.9 MB) |
+| <img src="minitab.png" width="44" alt=""> | **MiniTab 1.1** | A Command+Tab replacement that shows only the windows of the desktop you are on. | [MiniTab-1.1.dmg](https://github.com/Laya-Care/downloads/raw/main/MiniTab-1.1.dmg) (2.1 MB) |
 
 **You need:** a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer.
 
@@ -62,13 +62,13 @@ Laya works without any key, with the AI on your Mac. If you want, you can add yo
 ## Check your download
 
 ```bash
-shasum -a 256 ~/Downloads/Laya-1.0.dmg
+shasum -a 256 ~/Downloads/Laya-1.1.dmg
 ```
 
 | File | SHA-256 |
 |---|---|
-| Laya-1.0.dmg | `70246d410aaea764e2bdb55968f4907572637319e8e2189dd603ee166ea35ad0` |
-| MiniTab-1.0.dmg | `45eaffa63719bf956889bad9618b331d02c71fe2f607b9ea64fb411c85240ea4` |
+| Laya-1.1.dmg | `e5c5dcff69be971d8b9dff3ef760f9c598cae51454e757dc7863c233c5ed9249` |
+| MiniTab-1.1.dmg | `54a2407b823e1f9521713178c8126998c8f8c8149cd58b9562f08146670b41f6` |
 
 ---
 
