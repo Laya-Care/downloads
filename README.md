@@ -8,8 +8,8 @@
 
 | | App | What it is | Download |
 |---|---|---|---|
-| <img src="laya.png" width="44" alt=""> | **Laya 1.1** | A caretaker widget: one calm rhythm for your eyes, your body and your drinks. | [Laya-1.1.dmg](https://github.com/Laya-Care/downloads/raw/main/Laya-1.1.dmg) (4.9 MB) |
-| <img src="minitab.png" width="44" alt=""> | **MiniTab 1.1** | A Command+Tab replacement that shows only the windows of the desktop you are on. | [MiniTab-1.1.dmg](https://github.com/Laya-Care/downloads/raw/main/MiniTab-1.1.dmg) (2.1 MB) |
+| <img src="laya.png" width="44" alt=""> | **Laya 1.2** | A caretaker widget: one calm rhythm for your eyes, your body and your drinks. | [Laya-1.2.dmg](https://github.com/Laya-Care/downloads/raw/main/Laya-1.2.dmg) (5.1 MB) |
+| <img src="minitab.png" width="44" alt=""> | **MiniTab 1.2** | A Command+Tab replacement that shows only the windows of the desktop you are on. | [MiniTab-1.2.dmg](https://github.com/Laya-Care/downloads/raw/main/MiniTab-1.2.dmg) (2.0 MB) |
 
 **You need:** a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer.
 
@@ -47,6 +47,7 @@ Each app asks only when a feature first needs it. You can change any of them lat
 - Location: only for the weather, and only a rough position.
 - Calendars and Reminders: only if you switch them on.
 - Accessibility: only for "stay green" and the kids' limits.
+- An administrator's password, once: only if you switch on "Use Laya on every account of this Mac" for the kids' limits. macOS asks in its own window; Laya never sees the password.
 
 **MiniTab**
 
@@ -62,13 +63,13 @@ Laya works without any key, with the AI on your Mac. If you want, you can add yo
 ## Check your download
 
 ```bash
-shasum -a 256 ~/Downloads/Laya-1.1.dmg
+shasum -a 256 ~/Downloads/Laya-1.2.dmg
 ```
 
 | File | SHA-256 |
 |---|---|
-| Laya-1.1.dmg | `e5c5dcff69be971d8b9dff3ef760f9c598cae51454e757dc7863c233c5ed9249` |
-| MiniTab-1.1.dmg | `54a2407b823e1f9521713178c8126998c8f8c8149cd58b9562f08146670b41f6` |
+| Laya-1.2.dmg | `de6699e3494bae889f9e3504fa98fbb6fcbc4e14f96d8d0160c3fc23f1782090` |
+| MiniTab-1.2.dmg | `8d6449f4b22c988dbba60d0b1f123d613e0cb315d56ff46021065906b5237b0a` |
 
 ---
 
